@@ -39,11 +39,11 @@ h1{
 	margin:100px 200px;;
 	/* padding:80px; */
 	width:650px;
-	 box-shadow: 5px 5px 90px gray;
+	 /* box-shadow: 5px 5px 90px gray; */
 border:2px solid white;
 padding:10px;
 	padding-bottom:40px;
-	border-radius:20px;
+	border-radius:10px;
 }
 .product__photo{
 /* margin-top:30px; */
@@ -52,7 +52,6 @@ padding:10px;
 .title{
 	display:flex;
 	flex-direction:column;
-	gap:-20px;
 padding:10px;	
 }
 .product__info{
@@ -72,18 +71,18 @@ h1{
 	padding-bottom:15px;
 background-color:white;
 	margin-top:30px;
-	margin-left:-40px;
+	margin-left:-50px;
 	margin-bottom:30px;
 /* border:1px solid gray; */
-	border-radius:20px;
+	border-radius:10px;
 	/* overflow:hidden; */
-	 box-shadow: 1px 1px 5px gray;
+	 box-shadow: 1px 1px 2px gray;
 
 }
 .photo-main{
-	background-color:#9bf539;
-border-top-left-radius:20px;
-border-top-right-radius:20px;	
+	background-color:#a8f11d;
+border-top-left-radius:10px;
+border-top-right-radius:10px;	
 padding-right:30px;
 	/* overflow:hidden; */
 	
@@ -108,8 +107,9 @@ i{
 #ai{
 	margin-left:-70px;
 margin-top:-30px;
-	margin-bottom:30px;
-	margin-right:30px;
+	margin-bottom:70px;
+	margin-right:20px;
+
 }
 .alm{
 	margin-top:30px;
